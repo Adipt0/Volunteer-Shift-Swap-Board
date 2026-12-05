@@ -1,3 +1,12 @@
+--Formating
+SET LINESIZE 200
+SET PAGESIZE 100
+SET WRAP OFF
+COLUMN volunteer_id FORMAT 9999
+COLUMN volunteer_name FORMAT A25
+COLUMN email FORMAT A30
+COLUMN phone FORMAT A15
+       
 -- 1.Basic SELECT queries
 --Display all volunteers
 SELECT * FROM VOLUNTEER;
